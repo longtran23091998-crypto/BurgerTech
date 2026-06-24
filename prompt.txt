@@ -1,0 +1,53 @@
+Liệt kê toàn bộ các phần tử DOM cần thao tác trong hệ thống BurgerTech:
+
+- orderForm
+- foodName
+- foodPrice
+- cartList
+- totalPrice
+- checkoutBtn
+
+Giải thích vai trò của từng phần tử.
+
+Giải thích event.preventDefault().
+
+Điều gì xảy ra nếu không sử dụng preventDefault() trong form submit?
+
+Thiết kế mảng giỏ hàng:
+
+[
+    {
+        id: 1,
+        name: "Burger",
+        price: 50000
+    }
+]
+
+Giải thích push().
+
+Tại sao phải push món ăn vào mảng trước khi render?
+
+Giải thích forEach().
+
+Tại sao dùng forEach để duyệt giỏ hàng?
+
+Giải thích Event Delegation.
+
+Tại sao không gắn click trực tiếp cho từng nút Xóa?
+
+Thiết kế hàm checkout().
+
+Nếu giỏ hàng trống thì xử lý thế nào?
+
+Thiết kế hàm clearCart().
+
+Làm thế nào để xóa toàn bộ dữ liệu và cập nhật giao diện?
+
+Thiết kế giao diện BurgerTech theo phong cách Kiosk thức ăn nhanh:
+
+- màu đỏ
+- màu cam
+- nút thanh toán nổi bật
+- hover món ăn
+- responsive
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerTech Kiosk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🍔 BurgerTech Kiosk</h1>
+    <p>Tự phục vụ - Đặt món nhanh chóng</p>
+
+    <!-- Form thêm món ăn -->
+    <form id="orderForm">
+
+        <input
+            type="text"
+            id="foodName"
+            placeholder="Tên món ăn"
+            required>
+
+        <input
+            type="number"
+            id="foodPrice"
+            placeholder="Giá tiền"
+            required
+            min="0">
+
+        <button type="submit">
+            Thêm vào giỏ
+        </button>
+
+    </form>
+
+    <hr>
+
+    <!-- Khu vực giỏ hàng -->
+    <div id="cartArea">
+
+        <h2>🛒 Giỏ hàng</h2>
+
+        <ul id="cartList">
+            <li style="color: gray;">
+                Chưa có món ăn nào.
+            </li>
+        </ul>
+
+        <h3>
+            Tổng tiền:
+            <span id="totalPrice">0</span>
+            VNĐ
+        </h3>
+
+        <button id="checkoutBtn">
+            Thanh toán (Phím Enter)
+        </button>
+
+    </div>
+
+    <!-- File JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

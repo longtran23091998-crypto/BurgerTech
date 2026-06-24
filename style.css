@@ -1,0 +1,167 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 40px;
+}
+
+/* Tiêu đề */
+h1 {
+    text-align: center;
+    color: #d62828;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Form */
+#orderForm {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#orderForm input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+#orderForm input:focus {
+    outline: none;
+    border-color: #ff9f1c;
+    box-shadow: 0 0 5px rgba(255,159,28,0.4);
+}
+
+#orderForm button {
+    background: #ff9f1c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#orderForm button:hover {
+    background: #ff7b00;
+    transform: translateY(-2px);
+}
+
+/* Giỏ hàng */
+#cartArea {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#cartArea h2 {
+    margin-bottom: 20px;
+    color: #d62828;
+}
+
+/* Danh sách món */
+#cartList {
+    list-style: none;
+}
+
+#cartList li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+#cartList li:hover {
+    background: #fff8e6;
+}
+
+/* Nút xóa */
+.delete-btn {
+    background: #d62828;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #b00020;
+}
+
+/* Tổng tiền */
+h3 {
+    margin-top: 20px;
+    text-align: right;
+    color: #222;
+}
+
+#totalPrice {
+    color: #d62828;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Nút thanh toán */
+#checkoutBtn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+
+    background: #2a9d8f;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#checkoutBtn:hover {
+    background: #21867a;
+    transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+
+    #orderForm {
+        flex-direction: column;
+    }
+
+    #orderForm input,
+    #orderForm button {
+        width: 100%;
+    }
+}
